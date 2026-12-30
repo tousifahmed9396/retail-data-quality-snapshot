@@ -1,0 +1,6 @@
+{
+  "name": "Retail Data Quality Snapshot",
+  "description": "Data quality checks, rule-based cleaning, reconciliation, Excel/PDF snapshot generator, and standalone Python project repository for UCI Online Retail analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
